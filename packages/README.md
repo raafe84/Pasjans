@@ -1,0 +1,1 @@
+No vehicle package is included. Candidate identifiers are configured in development/app.conf. Build output goes to development/build/. The vehicle host remains locked without a verified parked-state service. No vehicle runtime validation has been performed.
