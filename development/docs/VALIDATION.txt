@@ -1,0 +1,8 @@
+Pasjans 0.1.0-test — development checks
+PASS: 16 Node.js engine tests (Klondike rules, deck invariants, move/undo, hints, saved state).
+PASS: native HMI bounds/state policy C++ test (desktop CPU).
+PASS: desktop QML smoke (Qt 6.12.1 / software rendering): draw, undo, pause, hint, cancel new, drag-and-drop, responsive scaling.
+PASS: experimental WinCE7 ARM build with Zig 0.15.2 and OpenIHU SDK; PE32 static inspection with expected Qt and COREDLL imports, ARM entry stub and relocation checks; ZIP CRC check.
+NOT TESTED: Qt 5.1/WinCE runtime, actual HMI maximization, vehicle runtime, verified parked-state service.
+No separate unit test of the vehicle guard as requested. Guard is fail closed.
+No vehicle deployment or release readiness asserted.
